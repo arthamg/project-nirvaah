@@ -31,10 +31,10 @@ Through Snehalaya, Nirvaah collaborated with community leadership in Hiware Baza
 
 Project Nirvaah acknowledges the contributions and support of the following organizations:
 
-1. **EndPoverty**
-2. **Snehalaya**
-3. **TERI** (The Energy and Resources Institute)
-4. **DeltaPure**
+1. **[EndPoverty](https://endpoverty.org.in/)** — Rural development & livelihoods
+2. **[Snehalaya](https://www.snehalaya.org/)** — Community welfare & empowerment
+3. **[TERI](https://www.teriin.org/)** — Energy & sustainability research
+4. **[DeltaPure](https://www.deltapureindia.com/)** — Water treatment technology
 
 ## Voices from the field
 
