@@ -10,6 +10,15 @@ Project Nirvaah is a community-led engineering initiative founded by [Artham Gup
 
 The design uses a foot-operated pump to generate pressure for reverse osmosis without relying on a mains-powered electric pump. Source water passes through a membrane, separating the treated stream from a concentrate stream. The project combines mechanical design, water treatment, field demonstrations and feedback from community members.
 
+## Impact at a glance
+
+| Milestone | Result |
+|---|---|
+| Community reach | 10,000+ individuals (reported in community testimonial) |
+| Crowdfunding | ₹5,00,000 INR raised on Ketto |
+| Fundraising period | Two months |
+| Power source | Foot-operated; no electricity required for the purification design |
+
 ## From prototype to community
 
 Through Snehalaya, Nirvaah collaborated with community leadership in Hiware Bazar, Maharashtra, to demonstrate the system and incorporate local feedback. A written testimonial by Padma Shri awardee Popatrao Pawar reports that the initiative reached more than **10,000 individuals** across underserved communities.
@@ -17,6 +26,15 @@ Through Snehalaya, Nirvaah collaborated with community leadership in Hiware Baza
 > Since our collaboration, the unit has served as a model not just in Hiware Bazar but across multiple underserved communities, reaching over 10,000 individuals.
 >
 > — Popatrao Pawar, community testimonial
+
+## Partners
+
+Project Nirvaah acknowledges the contributions and support of the following organizations:
+
+1. **EndPoverty**
+2. **Snehalaya**
+3. **TERI** (The Energy and Resources Institute)
+4. **DeltaPure**
 
 ## Voices from the field
 
