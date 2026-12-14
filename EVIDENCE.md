@@ -21,4 +21,6 @@ Source: [original Google Drive folder](https://drive.google.com/drive/folders/1I
 
 The testimonial text supports collaboration through Snehalaya in Hiware Bazar, foot-pumped purification, community feedback and reported reach above 10,000. This is attributed testimony, not independently audited impact. The TERI and DeltaPure files did not yield readable text; the site does not infer their contents. Photos and films are linked as supplied, not scene-verified. Dates are from filenames. Original documents can contain contact details; these are not transcribed into the site. Confirm permissions before redistributing copies.
 
-Before adding cost, fundraising, throughput, pressure, village count or TDS values, obtain the corresponding project records and verify measurement conditions. TDS alone is not proof of potable water.
+The project founder confirms that Nirvaah raised ₹5,00,000 INR over two months on Ketto, and identifies its partners in order of importance as EndPoverty, Snehalaya, TERI and DeltaPure. These are project-reported details; the Ketto campaign record and specific partnership scopes have not been independently reviewed here.
+
+Before adding cost, throughput, pressure, village count or TDS values, obtain the corresponding project records and verify measurement conditions. TDS alone is not proof of potable water.
