@@ -4,10 +4,9 @@ const photos=[
 {id:"1Ef00p7DbTsROzKEV96o4QuxSLMzntGfL",date:"July 27, 2025",label:"02"},
 {id:"167f6OLwzh34Im4qUnva1JQX2--3CGERQ",date:"July 27, 2025",label:"03"},
 {id:"1WwP0_2rpyLbl22D5pGyGy_TDQcq9b-eI",date:"July 31, 2025",label:"04"},
-{id:"1VAEuDy-Sn4FpqmojXkas6Ak2dgJk4",date:"July 31, 2025",label:"05"},
+{id:"1VAEuDy-Sn4FpqmojXhkXqas6Ak2dgJk4",date:"July 31, 2025",label:"05"},
 {id:"1YzDTrR4d9T5hxVoQlRiKlL3TxS9gZR30",date:"August 23, 2025",label:"06"}
 ];
-photos[4].id="1VAEuDy-Sn4FpqmojXhkXqas6Ak2dgJk4";
 const thumb=(id,size=1200)=>"https://drive.google.com/thumbnail?id="+encodeURIComponent(id)+"&sz=w"+size;
 const original=id=>"https://drive.google.com/file/d/"+encodeURIComponent(id)+"/view";
 const hero=document.querySelector(".heroimage");
