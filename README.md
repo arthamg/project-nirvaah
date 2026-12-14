@@ -22,7 +22,7 @@ Through Snehalaya, Nirvaah collaborated with community leadership in Hiware Baza
 
 [![Community field visit, June 16, 2025](https://drive.google.com/thumbnail?id=1etzbG80HbKSdADK4Y7xVRyiseX5bptd-&sz=w900)](https://drive.google.com/file/d/1etzbG80HbKSdADK4Y7xVRyiseX5bptd-/view)
 
-**[Watch the community experience video — June 19, 2025](https://drive.google.com/file/d/1g8Vo4CBTNdpVkkmy8GHQjo2y6dp81zpg/view)**
+**[Watch the community experience video with subtitles](https://canva.link/n2va24kxsy3yk1j)** · [Original recording](https://drive.google.com/file/d/1g8Vo4CBTNdpVkkmy8GHQjo2y6dp81zpg/view)
 
 Original field documentation from the project archive captures conversations, demonstrations and community participation.
 
