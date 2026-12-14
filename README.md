@@ -1,28 +1,41 @@
 # Project Nirvaah
 
-**Water without barriers.** A documentary-style project website for Artham Gupta's foot-powered reverse osmosis initiative.
+**Water without barriers.**
 
-## Run locally
-No packages, API keys or build step are required. Open `index.html` or run:
+Project Nirvaah is a community-led engineering initiative founded by [Artham Gupta](https://github.com/arthamg) to explore affordable, electricity-free water purification for rural India. Its foot-operated reverse osmosis system was designed around the constraints of communities where access to dependable electricity and suitable drinking water is limited.
 
-```sh
-python3 -m http.server 8000
-```
+[Explore the project website](https://arthamg.github.io/project-nirvaah/) · [Watch the project film](https://drive.google.com/file/d/13vSqts_yW4r-nrtJG1OvmPtlJDFIRWVw/view) · [Instagram — @nirvaah_bharat](https://www.instagram.com/nirvaah_bharat/)
 
-Then visit http://localhost:8000.
+## The engineering
 
-## Publish with GitHub Pages
-In this repository, go to Settings → Pages. Choose Deploy from a branch, select main and /(root), then Save. GitHub will show the live URL after deployment. The expected URL is https://arthamg.github.io/project-nirvaah/ (not verified as live yet).
+The design uses a foot-operated pump to generate pressure for reverse osmosis without relying on a mains-powered electric pump. Source water passes through a membrane, separating the treated stream from a concentrate stream. The project combines mechanical design, water treatment, field demonstrations and feedback from community members.
 
-## Structure
-- `index.html`: semantic sections, original evidence links, illustrative engineering SVG.
-- `styles.css`: responsive editorial design, mobile layout and reduced-motion styling.
-- `site.js`: photo gallery, accessible dialog, mobile menu, click-to-load film.
-- `EVIDENCE.md`: source inventory and limitations.
+## From prototype to community
 
-## Evidence and limitations
-The original photos, three short clips, summary film, and three PDF records are linked from the supplied publicly shared Google Drive archive. Images use Drive thumbnail URLs; the film uses Drive's preview player. Original links are provided when previews are unavailable. This is a dependency on Drive's sharing and preview behavior; local optimized copies would improve reliability.
+Through Snehalaya, Nirvaah collaborated with community leadership in Hiware Bazar, Maharashtra, to demonstrate the system and incorporate local feedback. A written testimonial by Padma Shri awardee Popatrao Pawar reports that the initiative reached more than **10,000 individuals** across underserved communities.
 
-The reported 10,000+ reach is attributed to the community testimonial from Popatrao Pawar. The system diagram is conceptual, not a certified engineering drawing. The two other PDF records and full audiovisual content have not been independently interpreted. No unsupported water safety, deployment or fundraising metrics are asserted. Review photo permissions and redact personal contact details from any documents before hosting local copies.
+> Since our collaboration, the unit has served as a model not just in Hiware Bazar but across multiple underserved communities, reaching over 10,000 individuals.
+>
+> — Popatrao Pawar, community testimonial
 
-The site is AI-assisted portfolio presentation, not the original engineering source code. Browser rendering and media playback have not yet been verified in a live deployment.
+## Voices from the field
+
+[![Community field visit, June 16, 2025](https://drive.google.com/thumbnail?id=1etzbG80HbKSdADK4Y7xVRyiseX5bptd-&sz=w900)](https://drive.google.com/file/d/1etzbG80HbKSdADK4Y7xVRyiseX5bptd-/view)
+
+**[Watch the community experience video — June 19, 2025](https://drive.google.com/file/d/1g8Vo4CBTNdpVkkmy8GHQjo2y6dp81zpg/view)**
+
+Original field documentation from the project archive captures conversations, demonstrations and community participation.
+
+## Documentation
+
+- [Project summary film](https://drive.google.com/file/d/13vSqts_yW4r-nrtJG1OvmPtlJDFIRWVw/view)
+- [Field photographs and additional videos](https://drive.google.com/drive/folders/1I29JYWwgi6q5OC2lxeeDmKEDMvibAWLb)
+- [Community testimonial](https://drive.google.com/file/d/10d2Yk7m0Sl44Jeoc6G4uCOtUiktz6ayJ/view)
+- [TERI letter of appreciation](https://drive.google.com/file/d/1h_E05pwXY4jniKrt0LChS5e1jF1fBqbK/view)
+- [Evidence inventory](EVIDENCE.md)
+
+## About this repository
+
+This repository contains the project's public website, built with semantic HTML, responsive CSS and vanilla JavaScript. It includes an illustrative system diagram, field media, and the original evidence archive. The website is a documentary case study rather than a release of the original hardware designs.
+
+Reported reach is attributed to the community testimonial. Drinking-water safety requires appropriate testing against applicable standards; this project overview is not a water-quality certification.
