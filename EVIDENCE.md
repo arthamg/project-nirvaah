@@ -7,6 +7,7 @@ Source: [original Google Drive folder](https://drive.google.com/drive/folders/1I
 | Community testimonial (Popatrao Pawar) | [PDF](https://drive.google.com/file/d/10d2Yk7m0Sl44Jeoc6G4uCOtUiktz6ayJ/view) |
 | TERI letter of appreciation | [PDF](https://drive.google.com/file/d/1h_E05pwXY4jniKrt0LChS5e1jF1fBqbK/view) |
 | DeltaPure record | [PDF](https://drive.google.com/file/d/14iiqGdEsgZUaMrcNDdqy_KjzrRcDDnbR/view) |
+| Subtitled community experience (edited video supplied by project founder) | [MP4](https://drive.google.com/file/d/1HRm6M-fH36Gjqc6yUd_je8Lgf-TzJLyb/view) |
 | Summary film | [MP4](https://drive.google.com/file/d/13vSqts_yW4r-nrtJG1OvmPtlJDFIRWVw/view) |
 | June 16 field clip | [MOV](https://drive.google.com/file/d/1_g5HxLL8WaACFq2gD7T1z4xUOFHQtOD6/view) |
 | June 19 field clip 1 | [MP4](https://drive.google.com/file/d/1g8Vo4CBTNdpVkkmy8GHQjo2y6dp81zpg/view) |
